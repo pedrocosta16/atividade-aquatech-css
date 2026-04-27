@@ -1,0 +1,223 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+body
+{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.header
+{
+    display: flex;
+    background-color: rgb(1, 2, 17);
+    align-items: center;
+    padding: 35px;
+    border-bottom: 4px solid aqua;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header .container_header
+{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar
+{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+    color: rgb(198, 159, 32);
+    margin-right: 5%;
+}
+
+.navbar a
+{
+    color: rgb(198, 159, 32);
+    text-decoration: none;
+}
+
+.agora
+{
+    font-weight: bold;
+}
+
+.banner
+{
+    background: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    height: 700px;
+    display: flex;
+    align-items: center;
+}
+
+.banner .container
+{
+    display: flex;
+    color: rgb(255, 255, 254);
+    margin-left: 40%;
+}
+
+.banner .container p
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+    width: 300px;
+    font-weight: 300px;
+}
+
+.bold
+{
+    font-weight: bold;
+}
+
+.social
+{
+    background-color: #f8f8f8;
+    flex-direction: column;
+}
+
+.boxes
+{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 200px;
+    padding: 40px;
+}
+
+.box
+{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    flex: 1;
+    max-width: 500px;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 55px;
+}
+
+.box img
+{
+    width: 200px;
+    margin-bottom: 15px;
+}
+
+.box h4
+{
+    color: #e6007e;
+    margin-bottom: 10px;
+}
+
+.footer
+{
+    display: flex;
+    background-color: aqua;
+    justify-content: center;
+    height: 100%;
+}
+
+.footer .container
+{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 50px;
+    height: 200px;
+}
+
+.titulo
+{
+    margin-left: 5%;
+    color: aqua;
+}
+
+.login
+{
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.login .container
+{
+    display: flex;
+    background-color: rgb(223, 223, 223);
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 40%;
+    min-height: 50%;
+    color: #e6007e;
+
+}
+
+.card
+{
+    width: 100%;
+}
+
+.card-login h2
+{
+    color: #e6007e;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.formulario
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.campo span
+{
+    display: flex;
+    color: #e6007e;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.titulo_card_login
+{
+    text-align: center;
+    border-radius: 8px;
+}
+
+.login .container button
+{
+    border: 2px #e6007e;
+    border-radius: 8px;
+    font-size: 25px;
+    background-color: #e6007e;
+    padding: 10px 40px;
+    margin: 20px;
+    color: #FFFFFF;
+    margin-bottom: 50px;
+}
+
+input
+{
+    border: 2px #e6007e solid;
+    text-align: center;
+    font-size: 30px;
+    border-radius: 10px;
+}
